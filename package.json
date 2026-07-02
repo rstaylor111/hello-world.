@@ -1,0 +1,14 @@
+{
+  "name": "astrocartography-module",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Astrocartography module for the Human Design SaaS: Supabase Edge Function, migration, and tests.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.ts\""
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "astronomy-engine": "^2.1.19"
+  }
+}

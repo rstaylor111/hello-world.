@@ -1,0 +1,6 @@
+{
+  "imports": {
+    "astronomy-engine": "npm:astronomy-engine@2.1.19",
+    "@supabase/supabase-js": "npm:@supabase/supabase-js@2"
+  }
+}
